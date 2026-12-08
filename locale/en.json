@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SpiritAtlas",
+    "description": "A map-first atlas of the world's drinks: entity, claim, and evidence layers with multilingual search, spatial queries, comparison, and regional statistics that stay traceable to sources.",
+    "detail": "docs/DETAIL.md"
+  }
+}

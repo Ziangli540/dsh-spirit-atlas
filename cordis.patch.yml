@@ -1,0 +1,4 @@
+- insert:
+    - id: spirit-atlas
+      name: 'dsh-spirit-atlas'
+      config: {}

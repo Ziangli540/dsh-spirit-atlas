@@ -1,0 +1,54 @@
+{
+  "name": "dsh-spirit-atlas",
+  "version": "0.2.0",
+  "private": false,
+  "description": "酒类知识库的可信数据层：实体—断言—证据三层模型，多语检索、空间查询、带分母的地域统计、可复现导入与合规导出。可作为 DSH 插件装载，也可单独作为数据引擎调用。",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./lib": "./lib.js",
+    "./store": "./src/store.js",
+    "./contract": "./src/contract.js",
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib.js",
+    "src",
+    "schemas",
+    "data",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "tools",
+    "examples"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/atlas.test.mjs tests/contract.test.mjs tests/lib.test.mjs",
+    "test:no-runner": "node tests/atlas.test.mjs && node tests/contract.test.mjs && node tests/lib.test.mjs"
+  },
+  "keywords": [
+    "spirit",
+    "whisky",
+    "wine",
+    "knowledge-base",
+    "provenance",
+    "geojson",
+    "gis",
+    "dsh-plugin",
+    "data-quality"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {},
+  "license": "MIT"
+}

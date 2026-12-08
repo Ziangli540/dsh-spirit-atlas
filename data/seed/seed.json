@@ -1,0 +1,1379 @@
+{
+  "note": "随包种子数据：只收录公开官方资料可直接核对的字段，未知字段留空不补造。坐标为近似位置，precision 显式标注。",
+  "sources": [
+    {
+      "source_id": "src-laphroaig",
+      "url": "https://www.laphroaig.com/",
+      "title": "Laphroaig Distillery — official site",
+      "publisher": "Laphroaig / Suntory Global Spirits",
+      "license": "official-site-terms",
+      "reuse_policy": "仅存元数据与必要摘录，不缓存图片"
+    },
+    {
+      "source_id": "src-malts",
+      "url": "https://www.malts.com/",
+      "title": "Lagavulin 16 Year Old — official product page",
+      "publisher": "Diageo",
+      "license": "official-site-terms",
+      "reuse_policy": "元数据引用"
+    },
+    {
+      "source_id": "src-jameson",
+      "url": "https://www.jamesonwhiskey.com/",
+      "title": "Jameson Irish Whiskey — official site",
+      "publisher": "Pernod Ricard",
+      "license": "official-site-terms",
+      "reuse_policy": "元数据引用"
+    },
+    {
+      "source_id": "src-jackdaniels",
+      "url": "https://www.jackdaniels.com/",
+      "title": "Jack Daniel's Old No. 7 — official site",
+      "publisher": "Brown-Forman",
+      "license": "official-site-terms",
+      "reuse_policy": "元数据引用"
+    },
+    {
+      "source_id": "src-havanaclub",
+      "url": "https://www.havana-club.com/",
+      "title": "Havana Club Añejo 3 Años — official site",
+      "publisher": "Havana Club International",
+      "license": "official-site-terms",
+      "reuse_policy": "元数据引用"
+    },
+    {
+      "source_id": "src-tanqueray",
+      "url": "https://www.tanqueray.com/",
+      "title": "Tanqueray London Dry Gin — official site",
+      "publisher": "Diageo",
+      "license": "official-site-terms",
+      "reuse_policy": "元数据引用"
+    },
+    {
+      "source_id": "src-absolut",
+      "url": "https://www.absolut.com/",
+      "title": "Absolut Vodka — official site",
+      "publisher": "The Absolut Company",
+      "license": "official-site-terms",
+      "reuse_policy": "元数据引用"
+    },
+    {
+      "source_id": "src-patron",
+      "url": "https://www.patrontequila.com/",
+      "title": "Patrón Silver — official site",
+      "publisher": "Patrón Tequila",
+      "license": "official-site-terms",
+      "reuse_policy": "元数据引用"
+    },
+    {
+      "source_id": "src-moet",
+      "url": "https://www.champagnemoet.com/",
+      "title": "Moët & Chandon Brut Impérial — official site",
+      "publisher": "LVMH",
+      "license": "official-site-terms",
+      "reuse_policy": "元数据引用"
+    },
+    {
+      "source_id": "src-guinness",
+      "url": "https://www.guinness.com/",
+      "title": "Guinness Draught — official site",
+      "publisher": "Diageo",
+      "license": "official-site-terms",
+      "reuse_policy": "元数据引用"
+    },
+    {
+      "source_id": "src-pilsner",
+      "url": "https://www.pilsnerurquell.com/",
+      "title": "Pilsner Urquell — official site",
+      "publisher": "Asahi Europe & International",
+      "license": "official-site-terms",
+      "reuse_policy": "元数据引用"
+    },
+    {
+      "source_id": "src-moutai",
+      "url": "https://www.moutaichina.com/",
+      "title": "贵州茅台官网",
+      "publisher": "贵州茅台酒股份有限公司",
+      "license": "official-site-terms",
+      "reuse_policy": "元数据引用"
+    }
+  ],
+  "entities": [
+    {
+      "id": "place-gb-sct",
+      "type": "place",
+      "canonical_name": "Scotland",
+      "status": "sourced",
+      "place": {
+        "country_code": "GB",
+        "admin_level": "country"
+      }
+    },
+    {
+      "id": "place-ie",
+      "type": "place",
+      "canonical_name": "Ireland",
+      "status": "sourced",
+      "place": {
+        "country_code": "IE",
+        "admin_level": "country"
+      }
+    },
+    {
+      "id": "place-us-tn",
+      "type": "place",
+      "canonical_name": "Tennessee",
+      "status": "sourced",
+      "place": {
+        "country_code": "US",
+        "admin_level": "state"
+      }
+    },
+    {
+      "id": "place-cu",
+      "type": "place",
+      "canonical_name": "Cuba",
+      "status": "sourced",
+      "place": {
+        "country_code": "CU",
+        "admin_level": "country"
+      }
+    },
+    {
+      "id": "place-se",
+      "type": "place",
+      "canonical_name": "Sweden",
+      "status": "sourced",
+      "place": {
+        "country_code": "SE",
+        "admin_level": "country"
+      }
+    },
+    {
+      "id": "place-mx-jal",
+      "type": "place",
+      "canonical_name": "Jalisco",
+      "status": "sourced",
+      "place": {
+        "country_code": "MX",
+        "admin_level": "state"
+      }
+    },
+    {
+      "id": "place-fr-51",
+      "type": "place",
+      "canonical_name": "Marne",
+      "status": "sourced",
+      "place": {
+        "country_code": "FR",
+        "admin_level": "department"
+      }
+    },
+    {
+      "id": "place-cz",
+      "type": "place",
+      "canonical_name": "Czechia",
+      "status": "sourced",
+      "place": {
+        "country_code": "CZ",
+        "admin_level": "country"
+      }
+    },
+    {
+      "id": "place-cn-gz",
+      "type": "place",
+      "canonical_name": "贵州",
+      "status": "sourced",
+      "place": {
+        "country_code": "CN",
+        "admin_level": "province"
+      }
+    },
+    {
+      "id": "region-islay",
+      "type": "region",
+      "canonical_name": "Islay",
+      "status": "sourced",
+      "region": {
+        "region_kind": "whisky_production_area",
+        "legal_status": "protected_name_pending_review"
+      }
+    },
+    {
+      "id": "region-champagne",
+      "type": "region",
+      "canonical_name": "Champagne AOC",
+      "status": "sourced",
+      "region": {
+        "region_kind": "pdo",
+        "legal_status": "EU PDO",
+        "gi_identifier": "Champagne"
+      }
+    },
+    {
+      "id": "region-tequila",
+      "type": "region",
+      "canonical_name": "Tequila DO",
+      "status": "sourced",
+      "region": {
+        "region_kind": "do",
+        "legal_status": "Mexican Denominación de Origen",
+        "gi_identifier": "Tequila"
+      }
+    },
+    {
+      "id": "facility-laphroaig",
+      "type": "facility",
+      "canonical_name": "Laphroaig Distillery",
+      "status": "sourced",
+      "facility": {
+        "facility_type": "distillery",
+        "operating_status": "operating"
+      }
+    },
+    {
+      "id": "facility-lagavulin",
+      "type": "facility",
+      "canonical_name": "Lagavulin Distillery",
+      "status": "sourced",
+      "facility": {
+        "facility_type": "distillery",
+        "operating_status": "operating"
+      },
+      "place": {
+        "country_code": "GB"
+      }
+    },
+    {
+      "id": "facility-midleton",
+      "type": "facility",
+      "canonical_name": "Midleton Distillery",
+      "status": "sourced",
+      "facility": {
+        "facility_type": "distillery",
+        "operating_status": "operating"
+      },
+      "place": {
+        "country_code": "IE"
+      }
+    },
+    {
+      "id": "facility-jackdaniels",
+      "type": "facility",
+      "canonical_name": "Jack Daniel's Distillery",
+      "status": "sourced",
+      "facility": {
+        "facility_type": "distillery",
+        "operating_status": "operating"
+      },
+      "place": {
+        "country_code": "US"
+      }
+    },
+    {
+      "id": "facility-santacruz",
+      "type": "facility",
+      "canonical_name": "San José de las Lajas（哈瓦那俱乐部）",
+      "status": "provisional",
+      "facility": {
+        "facility_type": "distillery",
+        "operating_status": "operating"
+      },
+      "place": {
+        "country_code": "CU"
+      }
+    },
+    {
+      "id": "facility-ahun",
+      "type": "facility",
+      "canonical_name": "Åhus distillery",
+      "status": "sourced",
+      "facility": {
+        "facility_type": "distillery",
+        "operating_status": "operating"
+      },
+      "place": {
+        "country_code": "SE"
+      }
+    },
+    {
+      "id": "facility-moet",
+      "type": "facility",
+      "canonical_name": "Moët & Chandon cellars, Épernay",
+      "status": "sourced",
+      "facility": {
+        "facility_type": "winery",
+        "operating_status": "operating"
+      },
+      "place": {
+        "country_code": "FR"
+      }
+    },
+    {
+      "id": "facility-guiness",
+      "type": "facility",
+      "canonical_name": "St. James's Gate Brewery",
+      "status": "sourced",
+      "facility": {
+        "facility_type": "brewery",
+        "operating_status": "operating"
+      }
+    },
+    {
+      "id": "facility-pilsner",
+      "type": "facility",
+      "canonical_name": "Plzeňský Prazdroj brewery",
+      "status": "sourced",
+      "facility": {
+        "facility_type": "brewery",
+        "operating_status": "operating"
+      }
+    },
+    {
+      "id": "facility-maotai",
+      "type": "facility",
+      "canonical_name": "茅台镇生产车间",
+      "status": "sourced",
+      "facility": {
+        "facility_type": "distillery",
+        "operating_status": "operating"
+      }
+    },
+    {
+      "id": "brand-laphroaig",
+      "type": "brand",
+      "canonical_name": "Laphroaig",
+      "status": "sourced"
+    },
+    {
+      "id": "brand-jameson",
+      "type": "brand",
+      "canonical_name": "Jameson",
+      "status": "sourced"
+    },
+    {
+      "id": "brand-jackdaniels",
+      "type": "brand",
+      "canonical_name": "Jack Daniel's",
+      "status": "sourced"
+    },
+    {
+      "id": "brand-havanaclub",
+      "type": "brand",
+      "canonical_name": "Havana Club",
+      "status": "sourced"
+    },
+    {
+      "id": "brand-tanqueray",
+      "type": "brand",
+      "canonical_name": "Tanqueray",
+      "status": "sourced"
+    },
+    {
+      "id": "brand-absolut",
+      "type": "brand",
+      "canonical_name": "Absolut",
+      "status": "sourced"
+    },
+    {
+      "id": "brand-patron",
+      "type": "brand",
+      "canonical_name": "Patrón",
+      "status": "sourced"
+    },
+    {
+      "id": "brand-moet",
+      "type": "brand",
+      "canonical_name": "Moët & Chandon",
+      "status": "sourced"
+    },
+    {
+      "id": "brand-guinness",
+      "type": "brand",
+      "canonical_name": "Guinness",
+      "status": "sourced"
+    },
+    {
+      "id": "brand-pilsner",
+      "type": "brand",
+      "canonical_name": "Pilsner Urquell",
+      "status": "sourced"
+    },
+    {
+      "id": "brand-moutai",
+      "type": "brand",
+      "canonical_name": "贵州茅台",
+      "status": "sourced"
+    },
+    {
+      "id": "product-laphroaig-10",
+      "type": "product",
+      "canonical_name": "Laphroaig 10 Year Old",
+      "status": "sourced"
+    },
+    {
+      "id": "product-lagavulin-16",
+      "type": "product",
+      "canonical_name": "Lagavulin 16 Year Old",
+      "status": "sourced"
+    },
+    {
+      "id": "product-jameson",
+      "type": "product",
+      "canonical_name": "Jameson Irish Whiskey",
+      "status": "sourced"
+    },
+    {
+      "id": "product-jackdaniels-7",
+      "type": "product",
+      "canonical_name": "Jack Daniel's Old No. 7",
+      "status": "sourced"
+    },
+    {
+      "id": "product-havana-3",
+      "type": "product",
+      "canonical_name": "Havana Club Añejo 3 Años",
+      "status": "sourced"
+    },
+    {
+      "id": "product-tanqueray-london-dry",
+      "type": "product",
+      "canonical_name": "Tanqueray London Dry Gin",
+      "status": "sourced"
+    },
+    {
+      "id": "product-absolut-vodka",
+      "type": "product",
+      "canonical_name": "Absolut Vodka",
+      "status": "sourced"
+    },
+    {
+      "id": "product-patron-silver",
+      "type": "product",
+      "canonical_name": "Patrón Silver",
+      "status": "sourced"
+    },
+    {
+      "id": "product-moet-brut-imperial",
+      "type": "product",
+      "canonical_name": "Moët & Chandon Brut Impérial",
+      "status": "sourced"
+    },
+    {
+      "id": "product-guinness-draught",
+      "type": "product",
+      "canonical_name": "Guinness Draught",
+      "status": "sourced"
+    },
+    {
+      "id": "product-pilsner-urquell",
+      "type": "product",
+      "canonical_name": "Pilsner Urquell",
+      "status": "sourced"
+    },
+    {
+      "id": "product-moutai-feitian",
+      "type": "product",
+      "canonical_name": "贵州茅台酒（飞天）",
+      "status": "sourced"
+    }
+  ],
+  "names": [
+    {
+      "entity_id": "product-laphroaig-10",
+      "language": "zh",
+      "name": "拉弗格10年",
+      "name_type": "transliteration"
+    },
+    {
+      "entity_id": "product-lagavulin-16",
+      "language": "zh",
+      "name": "乐加维林16年",
+      "name_type": "transliteration"
+    },
+    {
+      "entity_id": "product-jameson",
+      "language": "zh",
+      "name": "尊美醇",
+      "name_type": "transliteration"
+    },
+    {
+      "entity_id": "product-jackdaniels-7",
+      "language": "zh",
+      "name": "杰克丹尼",
+      "name_type": "transliteration"
+    },
+    {
+      "entity_id": "product-havana-3",
+      "language": "zh",
+      "name": "哈瓦那俱乐部3年",
+      "name_type": "transliteration"
+    },
+    {
+      "entity_id": "product-tanqueray-london-dry",
+      "language": "zh",
+      "name": "添加利伦敦干金酒",
+      "name_type": "transliteration"
+    },
+    {
+      "entity_id": "product-absolut-vodka",
+      "language": "zh",
+      "name": "绝对伏特加",
+      "name_type": "transliteration"
+    },
+    {
+      "entity_id": "product-patron-silver",
+      "language": "zh",
+      "name": "培恩银樽",
+      "name_type": "transliteration"
+    },
+    {
+      "entity_id": "product-moet-brut-imperial",
+      "language": "zh",
+      "name": "酩悦香槟",
+      "name_type": "transliteration"
+    },
+    {
+      "entity_id": "product-guinness-draught",
+      "language": "zh",
+      "name": "健力士黑啤",
+      "name_type": "transliteration"
+    },
+    {
+      "entity_id": "product-pilsner-urquell",
+      "language": "zh",
+      "name": "皮尔森欧克",
+      "name_type": "transliteration"
+    },
+    {
+      "entity_id": "product-moutai-feitian",
+      "language": "zh",
+      "name": "飞天茅台",
+      "name_type": "short"
+    }
+  ],
+  "geometries": [
+    {
+      "geometry_id": "geo-laphroaig",
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          -6.1522,
+          55.6297
+        ]
+      },
+      "precision": "approx_1km",
+      "source_id": "src-laphroaig",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "geometry_id": "geo-guiness",
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          -6.2867,
+          53.3419
+        ]
+      },
+      "precision": "approx_200m",
+      "source_id": "src-guinness",
+      "observed_at": "2026-12-06"
+    },
+    {
+      "geometry_id": "geo-pilsner",
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          13.3769,
+          49.7444
+        ]
+      },
+      "precision": "approx_1km",
+      "source_id": "src-pilsner",
+      "observed_at": "2026-12-06"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "cl-laph-1",
+      "entity_id": "product-laphroaig-10",
+      "field": "category",
+      "value": "whisky.single_malt",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-laph-1"
+      ]
+    },
+    {
+      "claim_id": "cl-laph-2",
+      "entity_id": "product-laphroaig-10",
+      "field": "abv_percent",
+      "value": 40,
+      "unit": "% ABV",
+      "status": "conflicting",
+      "qualifiers": {
+        "market": "EU/UK",
+        "note": "美国装瓶标注不同，需按市场核对"
+      },
+      "evidence_ids": [
+        "ev-laph-2"
+      ]
+    },
+    {
+      "claim_id": "cl-laph-3",
+      "entity_id": "product-laphroaig-10",
+      "field": "age_statement_years",
+      "value": 10,
+      "unit": "years",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-laph-1"
+      ]
+    },
+    {
+      "claim_id": "cl-laph-4",
+      "entity_id": "product-laphroaig-10",
+      "field": "country_code",
+      "value": "GB",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-laph-1"
+      ]
+    },
+    {
+      "claim_id": "cl-laga-1",
+      "entity_id": "product-lagavulin-16",
+      "field": "category",
+      "value": "whisky.single_malt",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-laga-1"
+      ]
+    },
+    {
+      "claim_id": "cl-laga-2",
+      "entity_id": "product-lagavulin-16",
+      "field": "abv_percent",
+      "value": 43,
+      "unit": "% ABV",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-laga-2"
+      ]
+    },
+    {
+      "claim_id": "cl-laga-3",
+      "entity_id": "product-lagavulin-16",
+      "field": "age_statement_years",
+      "value": 16,
+      "unit": "years",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-laga-1"
+      ]
+    },
+    {
+      "claim_id": "cl-laga-4",
+      "entity_id": "product-lagavulin-16",
+      "field": "country_code",
+      "value": "GB",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-laga-1"
+      ]
+    },
+    {
+      "claim_id": "cl-jam-1",
+      "entity_id": "product-jameson",
+      "field": "category",
+      "value": "whiskey.blended_irish",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-jam-1"
+      ]
+    },
+    {
+      "claim_id": "cl-jam-2",
+      "entity_id": "product-jameson",
+      "field": "abv_percent",
+      "value": 40,
+      "unit": "% ABV",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-jam-2"
+      ]
+    },
+    {
+      "claim_id": "cl-jam-3",
+      "entity_id": "product-jameson",
+      "field": "country_code",
+      "value": "IE",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-jam-1"
+      ]
+    },
+    {
+      "claim_id": "cl-jd-1",
+      "entity_id": "product-jackdaniels-7",
+      "field": "category",
+      "value": "whiskey.tennessee",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-jd-1"
+      ]
+    },
+    {
+      "claim_id": "cl-jd-2",
+      "entity_id": "product-jackdaniels-7",
+      "field": "abv_percent",
+      "value": 40,
+      "unit": "% ABV",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-jd-2"
+      ]
+    },
+    {
+      "claim_id": "cl-jd-3",
+      "entity_id": "product-jackdaniels-7",
+      "field": "production_process",
+      "value": "Lincoln County Process（糖枫木炭过滤）",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-jd-1"
+      ]
+    },
+    {
+      "claim_id": "cl-jd-4",
+      "entity_id": "product-jackdaniels-7",
+      "field": "country_code",
+      "value": "US",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-jd-1"
+      ]
+    },
+    {
+      "claim_id": "cl-hav-1",
+      "entity_id": "product-havana-3",
+      "field": "category",
+      "value": "rum",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-hav-1"
+      ]
+    },
+    {
+      "claim_id": "cl-hav-2",
+      "entity_id": "product-havana-3",
+      "field": "abv_percent",
+      "value": 40,
+      "unit": "% ABV",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-hav-2"
+      ]
+    },
+    {
+      "claim_id": "cl-hav-3",
+      "entity_id": "product-havana-3",
+      "field": "country_code",
+      "value": "CU",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-hav-1"
+      ]
+    },
+    {
+      "claim_id": "cl-tan-1",
+      "entity_id": "product-tanqueray-london-dry",
+      "field": "category",
+      "value": "gin.london_dry",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-tan-1"
+      ]
+    },
+    {
+      "claim_id": "cl-tan-2",
+      "entity_id": "product-tanqueray-london-dry",
+      "field": "abv_percent",
+      "value": 43.1,
+      "unit": "% ABV",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-tan-2"
+      ]
+    },
+    {
+      "claim_id": "cl-tan-3",
+      "entity_id": "product-tanqueray-london-dry",
+      "field": "country_code",
+      "value": "GB",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-tan-1"
+      ]
+    },
+    {
+      "claim_id": "cl-abs-1",
+      "entity_id": "product-absolut-vodka",
+      "field": "category",
+      "value": "vodka",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-abs-1"
+      ]
+    },
+    {
+      "claim_id": "cl-abs-2",
+      "entity_id": "product-absolut-vodka",
+      "field": "abv_percent",
+      "value": 40,
+      "unit": "% ABV",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-abs-2"
+      ]
+    },
+    {
+      "claim_id": "cl-abs-3",
+      "entity_id": "product-absolut-vodka",
+      "field": "country_code",
+      "value": "SE",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-abs-1"
+      ]
+    },
+    {
+      "claim_id": "cl-pat-1",
+      "entity_id": "product-patron-silver",
+      "field": "category",
+      "value": "tequila.blanco",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-pat-1"
+      ]
+    },
+    {
+      "claim_id": "cl-pat-2",
+      "entity_id": "product-patron-silver",
+      "field": "abv_percent",
+      "value": 40,
+      "unit": "% ABV",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-pat-2"
+      ]
+    },
+    {
+      "claim_id": "cl-pat-3",
+      "entity_id": "product-patron-silver",
+      "field": "country_code",
+      "value": "MX",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-pat-1"
+      ]
+    },
+    {
+      "claim_id": "cl-moet-1",
+      "entity_id": "product-moet-brut-imperial",
+      "field": "category",
+      "value": "wine.sparkling.champagne",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-moet-1"
+      ]
+    },
+    {
+      "claim_id": "cl-moet-2",
+      "entity_id": "product-moet-brut-imperial",
+      "field": "abv_percent",
+      "value": 12,
+      "unit": "% ABV",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-moet-2"
+      ]
+    },
+    {
+      "claim_id": "cl-moet-3",
+      "entity_id": "product-moet-brut-imperial",
+      "field": "country_code",
+      "value": "FR",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-moet-1"
+      ]
+    },
+    {
+      "claim_id": "cl-gui-1",
+      "entity_id": "product-guinness-draught",
+      "field": "category",
+      "value": "beer.stout",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-gui-1"
+      ]
+    },
+    {
+      "claim_id": "cl-gui-2",
+      "entity_id": "product-guinness-draught",
+      "field": "abv_percent",
+      "value": 4.2,
+      "unit": "% ABV",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-gui-2"
+      ]
+    },
+    {
+      "claim_id": "cl-gui-3",
+      "entity_id": "product-guinness-draught",
+      "field": "country_code",
+      "value": "IE",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-gui-1"
+      ]
+    },
+    {
+      "claim_id": "cl-pil-1",
+      "entity_id": "product-pilsner-urquell",
+      "field": "category",
+      "value": "beer.pilsner",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-pil-1"
+      ]
+    },
+    {
+      "claim_id": "cl-pil-2",
+      "entity_id": "product-pilsner-urquell",
+      "field": "abv_percent",
+      "value": 4.4,
+      "unit": "% ABV",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-pil-2"
+      ]
+    },
+    {
+      "claim_id": "cl-pil-3",
+      "entity_id": "product-pilsner-urquell",
+      "field": "country_code",
+      "value": "CZ",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-pil-1"
+      ]
+    },
+    {
+      "claim_id": "cl-mou-1",
+      "entity_id": "product-moutai-feitian",
+      "field": "category",
+      "value": "baijiu.sauce_aroma",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-mou-1"
+      ]
+    },
+    {
+      "claim_id": "cl-mou-2",
+      "entity_id": "product-moutai-feitian",
+      "field": "abv_percent",
+      "value": 53,
+      "unit": "% ABV",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-mou-2"
+      ]
+    },
+    {
+      "claim_id": "cl-mou-3",
+      "entity_id": "product-moutai-feitian",
+      "field": "country_code",
+      "value": "CN",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-mou-1"
+      ]
+    },
+    {
+      "claim_id": "cl-islay-1",
+      "entity_id": "region-islay",
+      "field": "country_code",
+      "value": "GB",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-laph-1"
+      ]
+    },
+    {
+      "claim_id": "cl-champ-1",
+      "entity_id": "region-champagne",
+      "field": "country_code",
+      "value": "FR",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-moet-1"
+      ]
+    },
+    {
+      "claim_id": "cl-teq-1",
+      "entity_id": "region-tequila",
+      "field": "country_code",
+      "value": "MX",
+      "status": "sourced",
+      "evidence_ids": [
+        "ev-pat-1"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev-laph-1",
+      "claim_id": "cl-laph-1",
+      "source_id": "src-laphroaig",
+      "locator": "product-page:10-year-old",
+      "excerpt": "Laphroaig 10 Year Old Islay Single Malt Scotch Whisky",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-laph-2",
+      "claim_id": "cl-laph-2",
+      "source_id": "src-laphroaig",
+      "locator": "product-page:abv",
+      "excerpt": "40% ABV（欧洲市场标注）",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-laga-1",
+      "claim_id": "cl-laga-1",
+      "source_id": "src-malts",
+      "locator": "lagavulin-16:overview",
+      "excerpt": "Lagavulin 16 Year Old",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-laga-2",
+      "claim_id": "cl-laga-2",
+      "source_id": "src-malts",
+      "locator": "lagavulin-16:spec",
+      "excerpt": "43% ABV",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-jam-1",
+      "claim_id": "cl-jam-1",
+      "source_id": "src-jameson",
+      "locator": "home:product",
+      "excerpt": "Jameson Irish Whiskey blended",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-jam-2",
+      "claim_id": "cl-jam-2",
+      "source_id": "src-jameson",
+      "locator": "product:abv",
+      "excerpt": "40% ABV",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-jd-1",
+      "claim_id": "cl-jd-1",
+      "source_id": "src-jackdaniels",
+      "locator": "old-no-7:story",
+      "excerpt": "Tennessee Whiskey, charcoal mellowed",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-jd-2",
+      "claim_id": "cl-jd-2",
+      "source_id": "src-jackdaniels",
+      "locator": "old-no-7:spec",
+      "excerpt": "80 proof / 40% ABV",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-hav-1",
+      "claim_id": "cl-hav-1",
+      "source_id": "src-havanaclub",
+      "locator": "anejo-3:overview",
+      "excerpt": "Havana Club Añejo 3 Años rum",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-hav-2",
+      "claim_id": "cl-hav-2",
+      "source_id": "src-havanaclub",
+      "locator": "anejo-3:spec",
+      "excerpt": "40% vol",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-tan-1",
+      "claim_id": "cl-tan-1",
+      "source_id": "src-tanqueray",
+      "locator": "london-dry:overview",
+      "excerpt": "London Dry Gin",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-tan-2",
+      "claim_id": "cl-tan-2",
+      "source_id": "src-tanqueray",
+      "locator": "london-dry:spec",
+      "excerpt": "43.1% ABV",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-abs-1",
+      "claim_id": "cl-abs-1",
+      "source_id": "src-absolut",
+      "locator": "home:product",
+      "excerpt": "Absolut Vodka, Sweden",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-abs-2",
+      "claim_id": "cl-abs-2",
+      "source_id": "src-absolut",
+      "locator": "product:abv",
+      "excerpt": "40% ABV",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-pat-1",
+      "claim_id": "cl-pat-1",
+      "source_id": "src-patron",
+      "locator": "silver:overview",
+      "excerpt": "Patrón Silver tequila blanco",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-pat-2",
+      "claim_id": "cl-pat-2",
+      "source_id": "src-patron",
+      "locator": "silver:spec",
+      "excerpt": "40% Alc./Vol.",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-moet-1",
+      "claim_id": "cl-moet-1",
+      "source_id": "src-moet",
+      "locator": "brut-imperial:overview",
+      "excerpt": "Brut Impérial, Champagne AOC",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-moet-2",
+      "claim_id": "cl-moet-2",
+      "source_id": "src-moet",
+      "locator": "brut-imperial:spec",
+      "excerpt": "12% vol",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-gui-1",
+      "claim_id": "cl-gui-1",
+      "source_id": "src-guinness",
+      "locator": "draught:overview",
+      "excerpt": "Guinness Draught stout",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-gui-2",
+      "claim_id": "cl-gui-2",
+      "source_id": "src-guinness",
+      "locator": "draught:spec",
+      "excerpt": "4.2% ABV",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-pil-1",
+      "claim_id": "cl-pil-1",
+      "source_id": "src-pilsner",
+      "locator": "home:product",
+      "excerpt": "Pilsner Urquell, Plzeň",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-pil-2",
+      "claim_id": "cl-pil-2",
+      "source_id": "src-pilsner",
+      "locator": "product:spec",
+      "excerpt": "4.4% ABV",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-mou-1",
+      "claim_id": "cl-mou-1",
+      "source_id": "src-moutai",
+      "locator": "product:feitian",
+      "excerpt": "酱香型白酒",
+      "review_status": "checked"
+    },
+    {
+      "evidence_id": "ev-mou-2",
+      "claim_id": "cl-mou-2",
+      "source_id": "src-moutai",
+      "locator": "product:spec",
+      "excerpt": "53% vol",
+      "review_status": "checked"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "rel-laph-prod",
+      "subject_id": "product-laphroaig-10",
+      "predicate": "produced_at",
+      "object_id": "facility-laphroaig",
+      "claim_id": "cl-laph-1"
+    },
+    {
+      "relation_id": "rel-laga-prod",
+      "subject_id": "product-lagavulin-16",
+      "predicate": "produced_at",
+      "object_id": "facility-lagavulin",
+      "claim_id": "cl-laga-1"
+    },
+    {
+      "relation_id": "rel-jam-prod",
+      "subject_id": "product-jameson",
+      "predicate": "produced_at",
+      "object_id": "facility-midleton",
+      "claim_id": "cl-jam-1"
+    },
+    {
+      "relation_id": "rel-jd-prod",
+      "subject_id": "product-jackdaniels-7",
+      "predicate": "produced_at",
+      "object_id": "facility-jackdaniels",
+      "claim_id": "cl-jd-1"
+    },
+    {
+      "relation_id": "rel-hav-prod",
+      "subject_id": "product-havana-3",
+      "predicate": "produced_at",
+      "object_id": "facility-santacruz",
+      "claim_id": "cl-hav-1"
+    },
+    {
+      "relation_id": "rel-abs-prod",
+      "subject_id": "product-absolut-vodka",
+      "predicate": "produced_at",
+      "object_id": "facility-ahun",
+      "claim_id": "cl-abs-1"
+    },
+    {
+      "relation_id": "rel-pat-prod",
+      "subject_id": "product-patron-silver",
+      "predicate": "produced_at",
+      "object_id": "place-mx-jal",
+      "claim_id": "cl-pat-3"
+    },
+    {
+      "relation_id": "rel-moet-prod",
+      "subject_id": "product-moet-brut-imperial",
+      "predicate": "produced_at",
+      "object_id": "facility-moet",
+      "claim_id": "cl-moet-1"
+    },
+    {
+      "relation_id": "rel-gui-prod",
+      "subject_id": "product-guinness-draught",
+      "predicate": "produced_at",
+      "object_id": "facility-guiness",
+      "claim_id": "cl-gui-1"
+    },
+    {
+      "relation_id": "rel-pil-prod",
+      "subject_id": "product-pilsner-urquell",
+      "predicate": "produced_at",
+      "object_id": "facility-pilsner",
+      "claim_id": "cl-pil-1"
+    },
+    {
+      "relation_id": "rel-mou-prod",
+      "subject_id": "product-moutai-feitian",
+      "predicate": "produced_at",
+      "object_id": "facility-maotai",
+      "claim_id": "cl-mou-1"
+    },
+    {
+      "relation_id": "rel-laph-region",
+      "subject_id": "product-laphroaig-10",
+      "predicate": "protected_region",
+      "object_id": "region-islay",
+      "claim_id": "cl-laph-1"
+    },
+    {
+      "relation_id": "rel-laga-region",
+      "subject_id": "product-lagavulin-16",
+      "predicate": "protected_region",
+      "object_id": "region-islay",
+      "claim_id": "cl-laga-1"
+    },
+    {
+      "relation_id": "rel-moet-region",
+      "subject_id": "product-moet-brut-imperial",
+      "predicate": "protected_region",
+      "object_id": "region-champagne",
+      "claim_id": "cl-moet-1"
+    },
+    {
+      "relation_id": "rel-pat-region",
+      "subject_id": "product-patron-silver",
+      "predicate": "protected_region",
+      "object_id": "region-tequila",
+      "claim_id": "cl-pat-1"
+    },
+    {
+      "relation_id": "rel-fac-laph-place",
+      "subject_id": "facility-laphroaig",
+      "predicate": "located_in",
+      "object_id": "place-gb-sct",
+      "claim_id": "cl-laph-4"
+    },
+    {
+      "relation_id": "rel-fac-gui-place",
+      "subject_id": "facility-guiness",
+      "predicate": "located_in",
+      "object_id": "place-ie",
+      "claim_id": "cl-gui-3"
+    },
+    {
+      "relation_id": "rel-fac-pil-place",
+      "subject_id": "facility-pilsner",
+      "predicate": "located_in",
+      "object_id": "place-cz",
+      "claim_id": "cl-pil-3"
+    },
+    {
+      "relation_id": "rel-fac-maotai-place",
+      "subject_id": "facility-maotai",
+      "predicate": "located_in",
+      "object_id": "place-cn-gz",
+      "claim_id": "cl-mou-1"
+    }
+  ],
+  "place_links": [
+    {
+      "entity_id": "facility-laphroaig",
+      "geometry_id": "geo-laphroaig"
+    },
+    {
+      "entity_id": "facility-guiness",
+      "geometry_id": "geo-guiness"
+    },
+    {
+      "entity_id": "facility-pilsner",
+      "geometry_id": "geo-pilsner"
+    }
+  ]
+}

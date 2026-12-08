@@ -1,0 +1,31 @@
+MIT License
+
+Copyright (c) 2026 SpiritAtlas contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+随包数据说明：
+
+- data/seed/seed.json 由本项目依据各品牌与酒厂公开官网整理，字段级定位写入 evidence 的 locator，
+  来源 URL、出版商与再利用策略登记在 sources 层。使用时请自行复核来源页面的当期条款。
+- data/geo/ne_110m_land.geojson 取自 Natural Earth 110m 陆地轮廓（public domain）。
+- examples/obdb/*.csv 取自 Open Brewery DB 公开快照（MIT），仅作导入示例。
+- data/fixtures/fixture.json 为合成测试夹具，带 is_test_fixture 标记，不构成任何真实酒款数据。

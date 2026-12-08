@@ -1,0 +1,177 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/spirit-atlas/spirit-atlas/schemas/payload.schema.json",
+  "title": "SpiritAtlas 导入载荷（plugin 契约）",
+  "description": "八个顶层数组的扁平结构。实体内不得内嵌 claims / evidence / geometry——那是 engine 形态，导入前需用 tools/atlas_ingest.py --target plugin 转换。",
+  "type": "object",
+  "definitions": {
+    "entityType": {
+      "enum": ["category", "place", "region", "facility", "brand", "product", "product_variant", "concept"]
+    },
+    "predicate": {
+      "enum": [
+        "produced_at",
+        "blended_at",
+        "aged_at",
+        "bottled_at",
+        "ingredient_origin",
+        "brand_origin",
+        "headquarters_at",
+        "located_in",
+        "protected_region",
+        "has_variant"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": ["source_id", "url"],
+      "additionalProperties": true,
+      "properties": {
+        "source_id": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "minLength": 1 },
+        "title": { "type": "string" },
+        "publisher": { "type": "string" },
+        "license": { "type": "string" },
+        "reuse_policy": { "type": "string" },
+        "retrieved_at": { "type": "string" }
+      }
+    },
+    "entity": {
+      "type": "object",
+      "required": ["id", "type", "canonical_name"],
+      "additionalProperties": true,
+      "not": {
+        "anyOf": [
+          { "required": ["claims"] },
+          { "required": ["evidence"] },
+          { "required": ["geometry"] }
+        ]
+      },
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "type": { "$ref": "#/definitions/entityType" },
+        "canonical_name": { "type": "string", "minLength": 1 },
+        "status": { "type": "string" },
+        "is_test_fixture": { "type": "boolean" },
+        "country_code": { "type": ["string", "null"] },
+        "place": {
+          "type": "object",
+          "additionalProperties": true,
+          "properties": {
+            "geometry_id": { "type": "string" },
+            "country_code": { "type": "string" },
+            "accuracy_level": { "type": "string" }
+          }
+        },
+        "region": {
+          "type": "object",
+          "additionalProperties": true,
+          "properties": {
+            "geometry_id": { "type": "string" },
+            "country_code": { "type": "string" }
+          }
+        }
+      }
+    },
+    "name": {
+      "type": "object",
+      "required": ["entity_id", "name"],
+      "additionalProperties": true,
+      "properties": {
+        "entity_id": { "type": "string" },
+        "language": { "type": "string" },
+        "name": { "type": "string", "minLength": 1 },
+        "name_type": { "type": "string" },
+        "source_id": { "type": "string" }
+      }
+    },
+    "claim": {
+      "type": "object",
+      "required": ["claim_id", "entity_id", "field"],
+      "additionalProperties": true,
+      "properties": {
+        "claim_id": { "type": "string", "minLength": 1 },
+        "entity_id": { "type": "string" },
+        "field": { "type": "string", "minLength": 1 },
+        "value": {},
+        "unit": { "type": ["string", "null"] },
+        "status": { "type": "string" },
+        "valid_from": { "type": ["string", "number", "null"] },
+        "valid_to": { "type": ["string", "number", "null"] },
+        "evidence_ids": { "type": "array", "items": { "type": "string" } },
+        "geometry_id": { "type": "string" }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["evidence_id", "claim_id", "source_id", "locator"],
+      "additionalProperties": true,
+      "properties": {
+        "evidence_id": { "type": "string", "minLength": 1 },
+        "claim_id": { "type": "string" },
+        "source_id": { "type": "string" },
+        "locator": { "type": "string", "minLength": 1 },
+        "excerpt": { "type": ["string", "null"] },
+        "review_status": { "enum": ["pending", "accepted", "rejected"] }
+      }
+    },
+    "geometry": {
+      "type": "object",
+      "required": ["geometry_id", "geojson"],
+      "additionalProperties": true,
+      "properties": {
+        "geometry_id": { "type": "string", "minLength": 1 },
+        "geojson": {
+          "type": "object",
+          "required": ["type", "coordinates"],
+          "properties": {
+            "type": { "enum": ["Point", "MultiPoint", "LineString", "Polygon", "MultiPolygon"] },
+            "coordinates": {}
+          }
+        },
+        "crs": { "type": "string" },
+        "precision": {
+          "enum": ["facility_exact", "address_approx", "city_centroid", "region_centroid", "country_centroid", "unknown"]
+        },
+        "source_id": { "type": "string" },
+        "observed_at": { "type": "string" }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "required": ["relation_id", "subject_id", "predicate", "object_id"],
+      "additionalProperties": true,
+      "properties": {
+        "relation_id": { "type": "string", "minLength": 1 },
+        "subject_id": { "type": "string" },
+        "predicate": { "$ref": "#/definitions/predicate" },
+        "object_id": { "type": "string" },
+        "claim_id": { "type": "string" },
+        "valid_from": { "type": ["string", "number", "null"] },
+        "valid_to": { "type": ["string", "number", "null"] }
+      }
+    },
+    "placeLink": {
+      "type": "object",
+      "required": ["entity_id", "geometry_id"],
+      "additionalProperties": false,
+      "properties": {
+        "entity_id": { "type": "string" },
+        "geometry_id": { "type": "string" }
+      }
+    }
+  },
+  "properties": {
+    "schema_version": { "const": 1 },
+    "sources": { "type": "array", "items": { "$ref": "#/definitions/source" } },
+    "entities": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/entity" } },
+    "names": { "type": "array", "items": { "$ref": "#/definitions/name" } },
+    "claims": { "type": "array", "items": { "$ref": "#/definitions/claim" } },
+    "evidence": { "type": "array", "items": { "$ref": "#/definitions/evidence" } },
+    "geometries": { "type": "array", "items": { "$ref": "#/definitions/geometry" } },
+    "relations": { "type": "array", "items": { "$ref": "#/definitions/relation" } },
+    "place_links": { "type": "array", "items": { "$ref": "#/definitions/placeLink" } }
+  },
+  "required": ["entities"],
+  "additionalProperties": true
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "note": "最小可用示例：2 个实体、2 条断言、2 条证据、1 个几何。字段口径见 schemas/payload.schema.json。",
+  "sources": [
+    {
+      "source_id": "src-example-distillery",
+      "url": "https://example.invalid/distillery/visit",
+      "title": "示例酒厂参观页",
+      "publisher": "Example Distillery",
+      "license": "official-site-terms",
+      "reuse_policy": "仅引用事实字段，不复制图片与文案",
+      "retrieved_at": "2026-12-08T00:00:00Z"
+    }
+  ],
+  "entities": [
+    {
+      "id": "facility-example-distillery",
+      "type": "facility",
+      "canonical_name": "示例酒厂",
+      "status": "provisional",
+      "country_code": "IE",
+      "is_test_fixture": false,
+      "place": { "country_code": "IE", "accuracy_level": "address_approx" }
+    },
+    {
+      "id": "product-example-12",
+      "type": "product",
+      "canonical_name": "示例单一麦芽 12 年",
+      "status": "provisional",
+      "country_code": "IE",
+      "is_test_fixture": false
+    }
+  ],
+  "names": [
+    {
+      "entity_id": "facility-example-distillery",
+      "language": "zh",
+      "name": "示例酒厂",
+      "name_type": "canonical",
+      "source_id": "src-example-distillery"
+    },
+    {
+      "entity_id": "product-example-12",
+      "language": "zh",
+      "name": "示例单一麦芽 12 年",
+      "name_type": "canonical",
+      "source_id": "src-example-distillery"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "cl-example-12-abv",
+      "entity_id": "product-example-12",
+      "field": "abv_percent",
+      "value": 43,
+      "unit": "% ABV",
+      "status": "verified",
+      "evidence_ids": ["ev-example-12-abv"]
+    },
+    {
+      "claim_id": "cl-example-12-age",
+      "entity_id": "product-example-12",
+      "field": "age_statement_years",
+      "value": 12,
+      "unit": "year",
+      "status": "verified",
+      "evidence_ids": ["ev-example-12-age"]
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev-example-12-abv",
+      "claim_id": "cl-example-12-abv",
+      "source_id": "src-example-distillery",
+      "locator": "products/example-12#spec-abv",
+      "excerpt": "43% ABV",
+      "review_status": "accepted"
+    },
+    {
+      "evidence_id": "ev-example-12-age",
+      "claim_id": "cl-example-12-age",
+      "source_id": "src-example-distillery",
+      "locator": "products/example-12#age",
+      "excerpt": "Aged 12 years",
+      "review_status": "accepted"
+    }
+  ],
+  "geometries": [
+    {
+      "geometry_id": "geom-example-distillery",
+      "geojson": { "type": "Point", "coordinates": [-8.4867, 51.9036] },
+      "crs": "EPSG:4326",
+      "precision": "address_approx",
+      "source_id": "src-example-distillery",
+      "observed_at": "2026-12-08T00:00:00Z"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "rel-example-produced-at",
+      "subject_id": "product-example-12",
+      "predicate": "produced_at",
+      "object_id": "facility-example-distillery",
+      "claim_id": "cl-example-12-abv"
+    }
+  ],
+  "place_links": [
+    { "entity_id": "facility-example-distillery", "geometry_id": "geom-example-distillery" }
+  ]
+}

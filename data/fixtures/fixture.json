@@ -1,0 +1,40 @@
+{
+  "note": "测试专用夹具：全部为合成占位实体，is_test_fixture=true，不得进入发布库。",
+  "sources": [
+    { "source_id": "src-fixture", "url": "https://example.invalid/fixture", "title": "合成夹具来源", "publisher": "test", "license": "none", "reuse_policy": "仅测试" }
+  ],
+  "entities": [
+    { "id": "fix-facility-a", "type": "facility", "canonical_name": "Fixture Distillery A", "status": "provisional", "is_test_fixture": true, "place": { "country_code": "ZZ", "accuracy_level": "address_approx" } },
+    { "id": "fix-facility-b", "type": "facility", "canonical_name": "Fixture Distillery B", "status": "provisional", "is_test_fixture": true, "place": { "admin_level": "unknown" } },
+    { "id": "fix-product-a", "type": "product", "canonical_name": "Fixture Product A", "status": "provisional", "is_test_fixture": true },
+    { "id": "fix-region", "type": "region", "canonical_name": "Fixture Region", "status": "provisional", "is_test_fixture": true, "region": { "region_kind": "test", "legal_status": "none" } }
+  ],
+  "names": [
+    { "entity_id": "fix-product-a", "language": "zh", "name": "夹具酒款甲", "name_type": "test" },
+    { "entity_id": "fix-product-a", "language": "fr", "name": "Produit Fixure", "name_type": "test" }
+  ],
+  "geometries": [
+    { "geometry_id": "geo-fix-a", "geojson": { "type": "Point", "coordinates": [10, 45] }, "precision": "approx_1km", "source_id": "src-fixture" },
+    { "geometry_id": "geo-fix-b", "geojson": { "type": "Point", "coordinates": [170, -40] }, "precision": "unknown", "source_id": "src-fixture" },
+    { "geometry_id": "geo-fix-poly", "geojson": { "type": "Polygon", "coordinates": [[[9, 44], [11, 44], [11, 46], [9, 46], [9, 44]]] }, "precision": "region", "source_id": "src-fixture" }
+  ],
+  "claims": [
+    { "claim_id": "cl-fix-1", "entity_id": "fix-product-a", "field": "category", "value": "test.synthetic", "status": "sourced", "evidence_ids": ["ev-fix-1"] },
+    { "claim_id": "cl-fix-2", "entity_id": "fix-product-a", "field": "abv_percent", "value": 40, "unit": "% ABV", "status": "sourced", "evidence_ids": ["ev-fix-2"] },
+    { "claim_id": "cl-fix-3", "entity_id": "fix-facility-a", "field": "country_code", "value": "ZZ", "status": "sourced", "evidence_ids": [] },
+    { "claim_id": "cl-fix-4", "entity_id": "fix-region", "field": "country_code", "value": "ZZ", "status": "sourced", "evidence_ids": ["ev-fix-3"] }
+  ],
+  "evidence": [
+    { "evidence_id": "ev-fix-1", "claim_id": "cl-fix-1", "source_id": "src-fixture", "locator": "fixture:1", "excerpt": "synthetic", "review_status": "pending" },
+    { "evidence_id": "ev-fix-2", "claim_id": "cl-fix-2", "source_id": "src-fixture", "locator": "fixture:2", "excerpt": "40%", "review_status": "pending" },
+    { "evidence_id": "ev-fix-3", "claim_id": "cl-fix-4", "source_id": "src-fixture", "locator": "fixture:3", "excerpt": "ZZ", "review_status": "pending" }
+  ],
+  "relations": [
+    { "relation_id": "rel-fix-prod", "subject_id": "fix-product-a", "predicate": "produced_at", "object_id": "fix-facility-a", "claim_id": "cl-fix-1" }
+  ],
+  "place_links": [
+    { "entity_id": "fix-facility-a", "geometry_id": "geo-fix-a" },
+    { "entity_id": "fix-facility-b", "geometry_id": "geo-fix-b" },
+    { "entity_id": "fix-region", "geometry_id": "geo-fix-poly" }
+  ]
+}

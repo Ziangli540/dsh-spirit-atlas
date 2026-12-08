@@ -1,0 +1,17 @@
+node_modules/
+out/
+build/
+dist/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+*.tmp
+*.tmp-*
+coverage/
